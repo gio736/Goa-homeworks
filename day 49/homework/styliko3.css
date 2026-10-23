@@ -1,0 +1,82 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  display: grid;
+  width: 800px;
+  height: 500px;
+  gap: 15px;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+
+  /* ვყოფთ სვეტებად და მწკრივებად */
+  grid-template-columns: 200px 1fr;
+  grid-template-rows: 80px 1fr 60px;
+
+  /* ვხატავთ განლაგების რუკას სურათის მიხედვით */
+  grid-template-areas:
+    "header header"
+    "sidebar main"
+    "footer footer";
+}
+
+/* საერთო სტილი ბლოკებისთვის */
+.container > div, 
+.header, .sidebar, .main, .footer {
+  background-color: #eadeee;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  color: #4a4556;
+  font-size: 18px;
+}
+
+/* ელემენტების დაკავშირება რუკის სახელებთან */
+.header {
+  grid-area: header;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+.sidebar {
+  grid-area: sidebar;
+}
+
+.main {
+  grid-area: main;
+}
+
+.footer {
+  grid-area: footer;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+

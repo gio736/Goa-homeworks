@@ -1,0 +1,50 @@
+
+#parent{
+height: 500px;
+width: 500px;
+border: 2px solid black;
+background-color: yellow;
+display: grid;
+grid-template-columns: repeat(2,450px);
+grid 
+
+
+}
+
+body{
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+
+}
+
+
+#child1{
+width: 500px;
+height: 130px;
+display: grid;    
+grid-column-start: 1;
+grid-column-end: 2;
+background-color: skyblue;
+
+}
+
+
+#child2{
+height: 130px;
+width: 100px;
+background-color: red;
+}
+
+
+#child3{
+
+
+
+
+}
+
+
+
+

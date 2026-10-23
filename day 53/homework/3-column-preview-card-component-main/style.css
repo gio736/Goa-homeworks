@@ -1,0 +1,138 @@
+
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    display: flex;
+    margin-top: 20px;
+    
+}
+
+
+
+#mydiv1{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    background-color: hsl(31, 77%, 52%);
+    border: none;
+    height: 500px;
+    width: 300px;
+    padding: 20px;
+    
+}    
+
+#mydiv2{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    background-color: hsl(184, 100%, 22%);
+    border: none;
+    height: 500px;
+    width: 300px;
+    padding: 20px;
+}
+
+
+
+#mydiv3{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    background-color: hsl(179, 100%, 13%);
+    border: none;
+    height: 500px;
+    width: 300px;
+    padding: 20px;
+}
+
+.myp{
+    font-size: 20px;
+    color: hsla(0, 0%, 100%, 0.75);
+}
+
+.mybutton{
+    border: none;
+    border-radius: 15px;
+    height: 40px;
+    width: 110px;
+    text-align: center;
+    color: hsl(31, 77%, 52%);
+}
+
+
+
+
+
+#myp2{
+    font-size: 20px;
+    color: hsla(0, 0%, 100%, 0.75);
+
+
+}
+
+
+
+
+#myp3{
+    font-size: 20px;
+    color: hsla(0, 0%, 100%, 0.75);
+
+}
+
+
+.mybutton2{
+    border: none;
+    border-radius: 15px;
+    height: 40px;
+    width: 110px;
+    text-align: center;
+    color: hsl(184, 100%, 22%);
+
+
+
+}
+
+
+
+
+
+.mybutton3{
+    border: none;
+    border-radius: 15px;
+    height: 40px;
+    width: 110px;
+    text-align: center;
+    color: hsl(179, 100%, 13%);
+
+
+}
+
+
+
+#myh1{
+    color: white;
+}
+
+
+
+.myh2{
+    color: white;
+}
+
+
+
+.myh3{
+    color: white;
+}

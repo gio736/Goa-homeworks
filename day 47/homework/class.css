@@ -1,0 +1,140 @@
+
+*{
+box-sizing: border-box;
+padding: 0;
+margin: 0;
+}
+
+body{
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+}
+
+
+#parent{
+height: 500px;
+width: 500px;
+display: grid;
+grid-template-columns: 255px 255px 255px ;
+grid-template-rows: 145px 145px 145px;
+justify-content: center;
+align-items: center;
+
+}
+
+
+#child1{
+height: 140px;
+width: 250px;
+text-align: center;
+font-size: 30px;
+display: flex;
+align-items: center;
+justify-content: center;
+background-color: skyblue;
+color: white;
+}
+
+
+#child2{
+height: 140px;
+width: 250px;
+text-align: center;
+font-size: 30px;
+display: flex;
+align-items: center;
+justify-content: center;
+background-color: orangered;
+color: white;
+}
+
+
+#child3{
+height: 140px;
+width: 250px;
+text-align: center;
+font-size: 30px;
+display: flex;
+align-items: center;
+justify-content: center;
+background-color: blue;
+color: white;
+}
+
+#child4{
+height: 140px;
+width: 250px;
+text-align: center;
+font-size: 30px;
+display: flex;
+align-items: center;
+justify-content: center;
+background-color: rgb(255, 195, 32);
+color: white;
+}
+
+
+#child5{
+height: 140px;
+width: 250px;
+text-align: center;
+font-size: 30px;
+display: flex;
+align-items: center;
+justify-content: center;
+background-color: purple;
+color: white;
+}
+
+#child6{
+height: 140px;
+width: 250px;
+text-align: center;
+font-size: 30px;
+display: flex;
+align-items: center;
+justify-content: center;
+background-color: rgb(133, 211, 16);
+color: white;
+}
+
+
+#child7{
+height: 140px;
+width: 250px;
+text-align: center;
+font-size: 30px;
+display: flex;
+align-items: center;
+justify-content: center;
+color: white;
+background-color: rgb(239, 94, 94);
+}
+
+
+#child8{
+height: 140px;
+width: 250px;
+text-align: center;
+font-size: 30px;
+display: flex;
+align-items: center;
+justify-content: center;
+color: white;
+background-color: rgb(29, 174, 174);
+}
+
+#child9{
+height: 140px;
+width: 250px;
+text-align: center;
+font-size: 30px;
+display: flex;
+align-items: center;
+justify-content: center;
+color: white;
+background-color: brown;
+}
+
