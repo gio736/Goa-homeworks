@@ -1,0 +1,18 @@
+
+/* მაგალითი პირველი  */
+
+.grid-columns-example {
+    display: grid;
+    grid-template-columns: 200px 400px;
+}
+
+
+
+/* მაგალითი მეორე  */
+
+.grid-rows-example {
+    display: grid;
+    grid-template-rows: 50px 200px;
+
+}
+

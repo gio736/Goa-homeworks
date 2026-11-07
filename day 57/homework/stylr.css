@@ -1,0 +1,58 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+
+body{
+display: flex;
+height: 100vh;
+justify-content: center;
+align-items: center;
+
+
+
+}
+
+#mydiv1{
+    height: 600px;
+    width: 600px;
+    background-color: rgb(4, 46, 160);
+    border: none;
+    display: flex;
+    align-items: center;
+    animation-name: Animation;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+}
+
+
+.mydiv2 {
+  height: 150px;
+  width: 150px;
+  border-radius: 50%; /* რომ იყოს მრგვალი როგორც ვიდეოში */
+  border: 2px solid black;
+  background-color: #f1c40f; /* ყვითელი/კრემისფერი ფერი */
+  animation-name: moveBackAndForth;
+  animation-duration: 2.5s;
+  animation-iteration-count: infinite;
+  
+}
+
+@keyframes moveBackAndForth {
+  0% {
+    transform: translate(20px, 0px);      
+  }
+  100% {
+    transform: translate(440px, 0px);   
+  }
+  
+        
+  
+}
+
+
+
+
+

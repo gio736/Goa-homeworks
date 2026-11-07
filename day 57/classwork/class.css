@@ -1,0 +1,69 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+#mydiv1{
+    background-color: red;
+    border: 5px double black;
+    height: 500px;
+    width: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+#mydiv2 {
+  height: 300px;
+  width: 350px;
+  border: 2px solid black;
+  background-color: aqua;
+  animation-name: first_animation;
+  animation-duration: 2s; /* დრო შეგიძლია გაზარდო, რომ უფრო ნელა და პლავნად იტრიალოს */
+  animation-iteration-count: infinite;
+  animation-timing-function: linear; /* ან ease, რომ მოძრაობა რბილი იყოს */
+}
+
+@keyframes first_animation {
+  0% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(45deg);
+  }
+  50% {
+    transform: rotate(90deg);
+  }
+  75% {
+    transform: rotate(135deg);
+  }
+  100% {
+    transform: rotate(180deg);
+  }
+}
+    
+
+    
+
+
+
+
+
+
+
+
+
+
+
+

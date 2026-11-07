@@ -1,0 +1,26 @@
+/* მაგალითი პირველი */
+
+a {
+    color: blue;
+}
+
+/* მაგალითი მეორე */
+a:visited{
+    color: purple;
+}
+
+/* მაგალითი მესამე*/
+a:hover{
+    color: red;
+    text-decoration: underline;
+    
+}
+/* მაგალითი მეოთხე*/
+a:active{
+    color: green;
+    text-decoration: dotted;
+
+
+}
+
+
