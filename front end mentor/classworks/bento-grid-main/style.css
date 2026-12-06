@@ -1,0 +1,534 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: #f5f5f5;
+    color: #121212;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 32px;
+}
+
+/* მთავარი Grid სტრუქტურა */
+.bento-grid {
+    width: 100%;
+    max-width: 1120px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 290px 60px 180px 230px;
+    gap: 24px;
+    grid-template-areas:
+        "create hero       hero       schedule"
+        "create manage     consistent schedule"
+        "ai     manage     consistent schedule"
+        "ai     growth     followers  followers";
+}
+
+/* საერთო ბარათის სტილი */
+.card {
+    border-radius: 16px;
+    padding: 26px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* 1. Create */
+.card-create {
+    grid-area: create;
+    background-color: #faeee2;
+    justify-content: center;
+    gap: 24px;
+}
+
+.card-create h2 {
+    font-size: 32px;
+    line-height: 1.05;
+    letter-spacing: -1px;
+    font-weight: 500;
+}
+
+.card-create h2 span {
+    color: #7651dc;
+    font-style: italic;
+}
+
+.create-btn-wrap {
+    position: relative;
+    width: fit-content;
+}
+
+.create-btn {
+    background-color: #ffcc69;
+    color: #7651dc;
+    border: none;
+    padding: 14px 24px;
+    border-radius: 999px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.cursor-icon {
+    position: absolute;
+    bottom: -14px;
+    right: 26px;
+    font-size: 22px;
+    transform: rotate(-35deg);
+    color: #121212;
+}
+
+/* 2. Hero */
+.card-hero {
+    grid-area: hero;
+    background-color: #7651dc;
+    color: #ffffff;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 36px;
+}
+
+.card-hero h1 {
+    font-size: 48px;
+    line-height: 1.05;
+    font-weight: 500;
+    letter-spacing: -1.5px;
+}
+
+.card-hero h1 span {
+    color: #ffcc69;
+}
+
+.stars {
+    color: #ffcc69;
+    font-size: 22px;
+    letter-spacing: 4px;
+    margin-top: 18px;
+}
+
+.card-hero p {
+    font-size: 15px;
+    opacity: 0.9;
+    margin-top: 6px;
+}
+
+/* 3. Schedule */
+.card-schedule {
+    grid-area: schedule;
+    background-color: #dcd1fc;
+    padding-right: 0;
+}
+
+.card-schedule h3 {
+    font-size: 26px;
+    line-height: 1.05;
+    letter-spacing: -0.8px;
+    font-weight: 500;
+    padding-right: 24px;
+}
+
+.chart-box {
+    background-color: #ffffff;
+    border-radius: 14px 0 0 14px;
+    padding: 16px;
+    margin: 16px 0;
+}
+
+.chart-title {
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.days {
+    display: flex;
+    gap: 10px;
+    font-size: 11px;
+    color: #888;
+    margin-bottom: 10px;
+}
+
+.days .active {
+    background-color: #ffe8e8;
+    color: #e05252;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-weight: 700;
+}
+
+.badge-active {
+    display: inline-block;
+    background-color: #e3f9e5;
+    color: #1f8b4c;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 999px;
+    margin-left: 48px;
+    margin-bottom: 6px;
+}
+
+.bars {
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+    height: 110px;
+}
+
+.bar-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+    justify-content: flex-end;
+    gap: 6px;
+}
+
+.bar {
+    width: 14px;
+    background-color: #7651dc;
+    border-radius: 999px;
+}
+
+.bar-col small {
+    font-size: 10px;
+    color: #888;
+}
+
+.schedule-desc {
+    font-size: 14px;
+    line-height: 1.3;
+    padding-right: 24px;
+}
+
+/* 4. AI Content */
+.card-ai {
+    grid-area: ai;
+    background-color: #ffcc69;
+}
+
+.card-ai h2 {
+    font-size: 32px;
+    line-height: 1.05;
+    letter-spacing: -1px;
+    font-weight: 500;
+}
+
+.chat-box {
+    background-color: #ffffff;
+    border-radius: 14px;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    position: relative;
+}
+
+.chat-msg {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    line-height: 1.3;
+}
+
+.chat-msg.user p {
+    background-color: #faeee2;
+    padding: 8px 10px;
+    border-radius: 10px;
+}
+
+.chat-msg.bot p {
+    background-color: #faeee2;
+    padding: 8px 10px;
+    border-radius: 10px;
+}
+
+.avatar, .bot-icon {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.avatar { background-color: #dcd1fc; }
+.bot-icon { background-color: #dcd1fc; color: #7651dc; font-weight: 700; }
+
+.chat-arrow {
+    align-self: flex-end;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background-color: #ffcc69;
+    color: #7651dc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+}
+
+/* 5. Manage */
+.card-manage {
+    grid-area: manage;
+    background-color: #ffffff;
+    padding-right: 0;
+}
+
+.platforms {
+    display: flex;
+    gap: 12px;
+    overflow: hidden;
+}
+
+.platform-pill {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+    padding: 8px 14px;
+    border-radius: 999px;
+    flex-shrink: 0;
+}
+
+.platform-pill .icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background-color: #ffcc69;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.platform-pill strong {
+    display: block;
+    font-size: 12px;
+}
+
+.platform-pill small {
+    font-size: 10px;
+    color: #888;
+}
+
+.card-manage h3 {
+    font-size: 24px;
+    line-height: 1.05;
+    letter-spacing: -0.8px;
+    font-weight: 500;
+    padding-right: 20px;
+}
+
+/* 6. Consistent */
+.card-consistent {
+    grid-area: consistent;
+    background-color: #ffcc69;
+    padding-bottom: 0;
+}
+
+.card-consistent h3 {
+    font-size: 24px;
+    line-height: 1.05;
+    letter-spacing: -0.8px;
+    font-weight: 500;
+}
+
+.calendar-mock {
+    background-color: #ffffff;
+    border-radius: 12px 12px 0 0;
+    overflow: hidden;
+    margin-top: 14px;
+}
+
+.cal-header {
+    background-color: #7651dc;
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 8px 12px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.cal-checks {
+    display: flex;
+    justify-content: space-around;
+    padding: 16px 10px;
+}
+
+.cal-checks span {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background-color: #7651dc;
+    color: #ffffff;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 7. Growth */
+.card-growth {
+    grid-area: growth;
+    background-color: #ffffff;
+}
+
+.card-growth h2 {
+    font-size: 46px;
+    font-weight: 500;
+    letter-spacing: -1.5px;
+}
+
+.card-growth p {
+    font-size: 14px;
+    color: #444;
+}
+
+.avatars {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.avatars span {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: #faeee2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+}
+
+/* 8. Followers */
+.card-followers {
+    grid-area: followers;
+    background-color: #7651dc;
+    color: #ffffff;
+    flex-direction: row;
+    align-items: center;
+    gap: 24px;
+}
+
+.follower-chart {
+    background-color: #ffffff;
+    color: #121212;
+    border-radius: 14px;
+    padding: 16px;
+    width: 220px;
+    flex-shrink: 0;
+    position: relative;
+}
+
+.follower-chart > small {
+    font-size: 11px;
+    color: #777;
+}
+
+.growth-num {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 4px 0 12px;
+}
+
+.growth-num strong {
+    font-size: 22px;
+}
+
+.pill-green {
+    background-color: #e3f9e5;
+    color: #1f8b4c;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 2px 6px;
+    border-radius: 999px;
+}
+
+.mini-bars {
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+    height: 55px;
+}
+
+.mini-bars span {
+    width: 12px;
+    background-color: #7651dc;
+    border-radius: 999px;
+}
+
+.follower-badge {
+    margin-top: 10px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    border-radius: 999px;
+    padding: 6px 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.up-circle {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background-color: #ffcc69;
+    color: #7651dc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+}
+
+.follower-badge small {
+    display: block;
+    font-size: 9px;
+    color: #777;
+}
+
+.follower-badge strong {
+    font-size: 13px;
+}
+
+.card-followers h2 {
+    font-size: 32px;
+    line-height: 1.05;
+    letter-spacing: -1px;
+    font-weight: 500;
+}
+
+/* მობილურსა და პლანშეტზე ადაპტაცია */
+@media (max-width: 960px) {
+    .bento-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        grid-template-areas:
+            "hero"
+            "manage"
+            "consistent"
+            "schedule"
+            "followers"
+            "growth"
+            "create"
+            "ai";
+    }
+
+    .card-followers {
+        flex-direction: column;
+        text-align: center;
+    }
+}

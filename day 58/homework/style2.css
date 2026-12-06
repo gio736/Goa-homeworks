@@ -1,0 +1,79 @@
+
+/* :root არის ფსევდო-კლასი, რომელიც დოკუმენტის მთავარ (ყველაზე მაღალ) ელემენტს — <html>-ს — შეესაბამება.
+   რისთვის გამოიყენება: ძირითადად მასში ვქმნით CSS ცვლადებს (მაგ: --main-color, --primary-size),
+   რათა მთელ პროექტში ერთიანი ფერები ან ზომები გამოვიყენოთ და ცვლილებისას მხოლოდ ერთ ადგილას შევცვალოთ.
+   გამოყენების სინტაქსი:
+   :root {
+       --color-purple: #96289e;
+   }
+   .box {
+       background-color: var(--color-purple);
+   }
+*/
+
+/* animation-timing-function განსაზღვრავს, თუ როგორ ნაწილდება ანიმაციის სიჩქარე მთელი ხანგრძლივობის განმავლობაში
+   (მაგალითად, იწყება ნელა, ჩქარდება ან თანაბრად მიდის).
+   რისთვის გამოიყენება: ანიმაციის მოძრაობას უფრო ბუნებრივ, რბილ ან მკვეთრ ხასიათს აძლევს.
+   გამოყენების სინტაქსი:
+   animation-timing-function: ease | linear | ease-in | ease-out | ease-in-out | cubic-bezier(...);
+*/
+
+
+
+
+
+*{
+    box-sizing: border-box; 
+    padding: 0;
+    margin: 0;
+
+}
+
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+    background-color: white;
+    background-image: radial-gradient(
+    circle,
+    #d1d5db 1px,
+    transparent 1px
+    );
+    background-size: 12px 12px;
+
+
+
+
+
+}
+
+#mydiv{
+    height: 200px;
+    width: 200px;
+    background-color: purple;
+    border-radius: 50%;
+    animation: circle 5s linear infinite;
+}
+ 
+
+
+@keyframes circle {
+    0% {
+        transform: rotate(0deg) scale(1);
+    }
+    50% {
+        transform: rotate(180deg) scale(1.1);
+    }
+    100% {
+        transform: rotate(360deg) scale(1);
+    }
+}
+
+
+
+
+
+

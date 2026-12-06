@@ -1,0 +1,61 @@
+
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+}
+#parent{
+height: 200px;
+width: 680px;
+border: 2px solid violet;
+background-color: burlywood;
+border-radius: 10px;
+display: flex;
+align-items: center;
+
+}
+#child {
+    height: 100px;
+    width: 100px;
+    border: none;
+    background-color: blue;
+    border-radius: 50%;
+
+    animation: move 3.4s linear infinite;
+}
+
+@keyframes move {
+    0% {
+        transform: translateX(0);
+    }
+
+    44.12% {
+        transform: translateX(290px);
+    }
+
+    50% {
+        transform: translateX(290px);
+    }
+
+    94.12% {
+        transform: translateX(550px);
+    }
+
+    100% {
+        transform: translateX(550px);
+    }
+}
+#parent:hover{
+    cursor: grab;
+
+
+
+}

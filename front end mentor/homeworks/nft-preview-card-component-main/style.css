@@ -1,0 +1,134 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Outfit:wght@100..900&display=swap');
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Outfit;
+}
+
+
+body{
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+background-color: hsl(217, 54%, 11%);
+
+}
+
+
+#mydiv1{
+    background-color:hsl(216, 50%, 16%);
+    height: 610px;
+    width: 350px;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 22px;
+    border-radius: 15px;
+
+
+}
+
+#mydiv2{
+    display: flex;       
+    justify-content: space-between;
+    gap: 55px;
+    margin-top: 20px;
+
+
+
+
+}
+
+#mydiv3{
+    display: flex;
+    margin-top: 80px;
+
+
+}
+
+#myp{
+    margin-top: 15px;
+    color: #415572;
+    padding-right: 30px;
+
+}
+
+#myp2{
+    color: #23a2ae;
+    padding-right: 60px;
+
+
+
+}
+
+#myp3{
+    color: #546a86;
+}
+
+#myp5{
+    color: #8a9bac;
+    margin-left: 5px;
+}
+
+#myp4{
+    color: #4a617c;
+}
+
+#mydiv1 img{
+    border-radius: 10px;
+}
+
+
+#mydiv1 h1{
+    color: white;
+
+}
+
+
+
+
+#mydiv3 img{
+    border: 2px solid #717b7e;
+    border-radius: 25px;
+
+
+}
+
+
+
+#myh1{
+    font-size: 18px;
+    padding-right: 130px;
+    margin-top: 15px;
+    
+
+}
+
+
+
+#myp2 img{
+    padding-right: 5px;
+    
+}
+
+#myp3 img{
+padding-right:  5px;
+
+
+}
+
+
+#myimage{
+    margin-right:  15px;
+    margin-bottom: 15px;
+}
+
+
+
+

@@ -1,0 +1,52 @@
+
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+
+#mydiv{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    height: 400px;
+    width: 400px;
+    border-radius: 50%;
+    border: 2px double black;
+    background-color: rgba(228, 99, 13, 0.888);
+
+    animation: Circle 2s linear infinite;
+}
+@keyframes Circle{
+    0%{
+        transform: rotate(0deg);
+    }
+
+    100%{
+        transform: rotate(360deg);
+    }
+
+
+}
+#myp{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+
+
+
