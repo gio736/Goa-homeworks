@@ -1,0 +1,187 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-image: url('Gemini_Generated_Image_k5duzdk5duzdk5du.jpeg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+#parent {
+  height: 495px;
+  width: 600px;
+  align-self: center;
+  margin-top: auto;
+  margin-bottom: 20px;
+  border: 2px solid blueviolet;
+  background-color: aqua;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 15px;
+}
+
+#child1 {
+    height: 250px;
+    width: 250px;
+    border: 2px solid black;
+    background-color: wheat;
+    margin-bottom: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start; /* შუის ნაცვლად ზემოდან იწყებს განლაგებას */
+    align-items: center;
+    padding-top: 25px;           /* ზედა კიდიდან ლამაზი დაშორება */
+    gap: 8px;                    /* ინფუთებს შორის დაშორება */
+}
+
+#child1 h2 {
+    margin-bottom: 5px; /* ქვემოდან აშორებს Name ველს */
+} 
+
+
+#mybutton{
+  height: 40px;
+  width: 70px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+
+}
+
+#mybutton:hover{
+  background-color: #FF8C00;
+  color: white;
+}
+
+
+.myinput1{
+  border: none;
+  color: black;
+  padding: 5px;
+
+
+}
+
+#child2{
+  height: 250px;
+  width: 250px;
+  border: 2px solid black;
+  background-color: wheat;
+  margin-bottom: 5px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; 
+  align-items: center;
+  padding-top: 25px;           
+  gap: 8px;                    
+}
+
+
+#child2 h2 {
+  margin-bottom: 5px; 
+} 
+
+
+#child2 p{
+color: black;
+
+
+
+}
+
+
+#child2 a{
+  text-decoration: none;
+  color: rgb(2, 2, 247);
+
+
+}
+
+
+
+
+#header1 {
+  background-color: #101010;
+  height: 170px;
+  display: flex;
+  align-items: center;
+  padding: 0 40px;
+  margin: 0 10px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+#header1 nav {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.nav-list {
+  list-style-type: disc;
+  color: white;
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-list .link {
+  white-space: nowrap; 
+  text-decoration: none;  
+  color: aqua;
+}
+
+.nav-list .link:hover {
+  color: #FF8C00;
+}
+
+#header1 nav {
+  margin: 0 auto; 
+  
+}
+
+#header1 nav {
+  margin-right: 480px; 
+}
+
+
+.header-right-info {
+  margin-left: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: right;
+  color: #B0B8C4;
+  font-size: 13px;
+  max-width: 240px;
+}
+
+.header-right-info p {
+  margin: 0;
+}
+
+.header-right-info .page-title {
+  color: #FF8C00;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+
+
+
+
+
+
