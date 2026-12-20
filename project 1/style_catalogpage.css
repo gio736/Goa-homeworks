@@ -1,0 +1,286 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #0D1117;
+  color: #E6EDF3;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Header */
+#header1 {
+  background-color: #131416;
+  min-height: 170px;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 16px 40px;
+  margin: 0 10px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #2A2F38;
+}
+
+.brand-logo {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+}
+
+.brand-logo img {
+  height: 130px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+}
+
+#header1 nav {
+  position: static;
+  transform: none;
+  margin: 0 auto;
+  flex: 1 1 auto;
+  display: flex;
+  justify-content: center;
+}
+
+#header1 .nav-list {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  list-style-type: disc;
+  color: #FFFFFF;
+}
+
+#header1 .nav-list li {
+  white-space: nowrap;
+}
+
+#header1 .nav-list a,
+#header1 .nav-list .link {
+  color: #00FFFF;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+#header1 .nav-list a:hover,
+#header1 .nav-list .link:hover,
+#header1 .nav-list .link.active {
+  color: #FF8C00;
+}
+
+/* შენი დატოვებული .contact-info ბლოკები */
+.contact-info {
+  margin-left: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: right;
+  color: #B0B8C4;
+  font-size: 13px;
+  max-width: 320px;
+}
+
+.contact-info h3,
+.contact-info .page-title {
+  color: #FF8C00;
+  font-weight: bold;
+  font-size: 16px;
+  margin: 0 0 2px;
+}
+
+.contact-info p {
+  margin: 0;
+}
+
+.contact-info a {
+  color: #00FFFF;
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  color: #FF8C00;
+}
+
+/* იგივე სტილი Catalog-ის ჰედერის ბლოკისთვისაც */
+.catalog-info {
+  margin-left: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: right;
+  color: #B0B8C4;
+  font-size: 13px;
+  max-width: 320px;
+}
+
+.catalog-info h3,
+.catalog-info .page-title {
+  color: #FF8C00;
+  font-weight: bold;
+  font-size: 16px;
+  margin: 0 0 2px;
+}
+
+.catalog-info p {
+  margin: 0;
+}
+
+.catalog-info a {
+  color: #00FFFF;
+  text-decoration: none;
+}
+
+.catalog-info a:hover {
+  color: #FF8C00;
+}
+
+/* Catalog Section */
+.catalog-section {
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 0 24px 60px;
+}
+
+.section-title {
+  text-align: center;
+  color: #FF8C00;
+  font-size: 28px;
+  margin-bottom: 32px;
+  letter-spacing: 0.5px;
+}
+
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.catalog-card {
+  background-color: rgba(19, 20, 22, 0.92);
+  border: 1px solid #2A2F38;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.catalog-card:hover {
+  transform: translateY(-4px);
+  border-color: #00FFFF;
+}
+
+.catalog-card .card-img {
+  width: 100%;
+  height: 170px;
+  object-fit: contain;
+  background-color: #FFFFFF;
+  border-radius: 8px;
+  border: 1px solid #2A2F38;
+  padding: 8px;
+  display: block;
+}
+
+.card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.badge {
+  color: #00FFFF;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.price {
+  color: #FF8C00;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.catalog-card h3 {
+  color: #E6EDF3;
+  font-size: 18px;
+}
+
+.catalog-card p {
+  color: #B0B8C4;
+  font-size: 14px;
+  line-height: 1.55;
+  flex: 1 1 auto;
+}
+
+.card-btn {
+  align-self: flex-start;
+  margin-top: 6px;
+  padding: 9px 16px;
+  border-radius: 8px;
+  background-color: #FF8C00;
+  color: #0D1117;
+  font-size: 13px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.card-btn:hover {
+  background-color: #00FFFF;
+}
+
+@media (max-width: 1050px) {
+  #header1 {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 16px 20px;
+  }
+
+  .contact-info,
+  .catalog-info {
+    margin-left: 0;
+    text-align: center;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 900px) {
+  .catalog-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .catalog-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #header1 .nav-list {
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+

@@ -7,9 +7,14 @@
 
 
 body{
-background-color: #0D1117;
-height: 300vh;
-
+  height: 300vh;
+  display: flex;
+  flex-direction: column;
+  background-image: url('Gemini_Generated_Image_k5duzdk5duzdk5du.jpeg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
 
 
 }
@@ -32,6 +37,58 @@ height: 300vh;
   left: 50%;
   transform: translateX(-50%);
 }
+
+.mybutton1{
+  margin-bottom: 12px;
+  height: 200px;
+  width: 100px;
+  cursor: pointer;
+
+
+}
+
+.mybutton1:hover{
+  background-color: aquamarine;
+  cursor: pointer;
+}
+
+
+
+
+.mybutton2{
+  margin-bottom: 10px;
+  background-color: #FF8C00;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  width: 150px;
+  cursor: pointer;
+
+}
+  
+.mybutton2:hover{
+  background-color: aqua;  
+
+
+}
+
+
+
+
+.mybutton2 img{
+color: #050505;
+
+
+}
+
+
+
+
+
+
+
+
 
 .nav-list {
   list-style-type: disc;
@@ -96,16 +153,93 @@ height: 300vh;
 
 
 .item-9 {
-    grid-column: 2;
+  grid-column: 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+
 }
 
 .item-10 {
     grid-column: 3;
+    display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+
 }
 
+
+.item-9 p{
+  margin-top: 10px;
+  margin-bottom: 15px;
+}
+
+#mybutton4{
+  margin-bottom: 10px;
+  background-color: #FF8C00;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  width: 150px;
+  cursor: pointer;
+}
+
+
+#mybutton4:hover{
+  background-color: aqua;
+     
+}
+
+
+#mybutton4 img{
+color: #050505;
+
+
+}
+
+
+
+
+.item-10 p{
+  margin-top: 10px;
+  margin-bottom: 15px;
+}
+
+#mybutton6{
+  margin-bottom: 10px;
+  background-color: #FF8C00;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  width: 150px;
+  cursor: pointer;
+}
+
+
+#mybutton6:hover{
+  background-color: aqua;
+     
+}
+
+
+#mybutton6 img{
+color: #050505;
+
+
+}
+
+
+
+
 .grid-container  div {
-    height: 350px;
-    width: 350px;
+    height: 405px;
+    width: 380px;
     border: 2px solid #3a4a58;
     color: #ffffff;
     font-size: 20px;
@@ -116,20 +250,121 @@ height: 300vh;
 
 
 .mydiv1{
-
-
-
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
 
 
 }
 
 
-
-.mydiv2{}
-
-
-
-.mydiv3{}
+.mydiv1 p{
+  margin-top: 10px;
+  margin-bottom: 15px;
 
 
+}
 
+#mybutton3{
+  margin-bottom: 12px;
+  height: 200px;
+  width: 100px;
+  cursor: pointer;
+
+}
+
+#mybutton3:hover{
+  background-color: aquamarine;
+  cursor: pointer;
+}
+
+#mybutton5{
+  margin-bottom: 12px;
+  height: 200px;
+  width: 100px;
+  cursor: pointer;
+
+
+
+}
+
+#mybutton5:hover{
+  background-color: aquamarine;
+  cursor: pointer;
+}
+
+html, body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+/* პლანშეტი / ჰედერის გადაწყობა */
+@media (max-width: 1050px) {
+  #header1 {
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 0 6px;
+    padding: 16px;
+    gap: 14px;
+  }
+
+  #header1 nav {
+    order: 3;
+    flex: 1 1 100%;
+  }
+
+  #header1 .nav-list {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 20px;
+  }
+
+  .contact-info,
+  .catalog-info,
+  .testimonials-info {
+    margin-left: 0;
+    text-align: center;
+    max-width: 100%;
+  }
+}
+
+/* 2 სვეტი ბადეებზე */
+@media (max-width: 900px) {
+  .catalog-grid,
+  .testimonials-grid,
+  .home-features {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .contact-layout,
+  .auth-grid,
+  .hero-box {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* მობილური */
+@media (max-width: 640px) {
+  #header1 {
+    position: static;
+    min-height: auto;
+    padding: 12px;
+  }
+
+  #header1 .nav-list {
+    list-style-type: none;
+    gap: 8px 14px;
+    font-size: 14px;
+  }
+
+  #header1 .nav-list li {
+    white-space: normal;
+  }
+
+  .catalog-grid,
+  .testimonials-grid,
+  .home-features {
+    grid-template-columns: 1fr;
+  }
+}

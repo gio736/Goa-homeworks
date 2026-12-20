@@ -1,0 +1,290 @@
+
+body {
+  display: flex;
+  flex-direction: column;
+  background-image: url('Gemini_Generated_Image_k5duzdk5duzdk5du.jpeg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  height: 300vh;
+  margin: 0;
+}
+
+#header1 {
+  background-color: #131416;
+  min-height: 170px;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 16px 40px;
+  margin: 0 10px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+#header1 nav {
+  position: static;
+  transform: none;
+  margin: 0 auto;
+  flex: 1 1 auto;
+  display: flex;
+  justify-content: center;
+}
+
+#header1 .nav-list {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  list-style-type: disc;
+  color: #ffffff;
+  margin: 0;
+  padding: 0;
+}
+
+#header1 .nav-list li {
+  white-space: nowrap;
+}
+
+#header1 .nav-list a,
+#header1 .nav-list .link {
+  color: aqua;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+#header1 .nav-list a:hover,
+#header1 .nav-list .link:hover {
+  color: #FF8C00;
+}
+
+.contact-info {
+  margin-left: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: right;
+  color: #B0B8C4;
+  font-size: 13px;
+  max-width: 320px;
+}
+
+.contact-info h3,
+.contact-info .page-title {
+  color: #FF8C00;
+  font-weight: bold;
+  font-size: 16px;
+  margin: 0 0 2px;
+}
+
+.contact-info p {
+  margin: 0;
+}
+
+.contact-info a {
+  color: #00FFFF;
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  color: #FF8C00;
+}
+
+
+.contact-section {
+  max-width: 1100px;
+  margin: 50px auto;
+  padding: 0 24px;
+}
+
+.section-title {
+  text-align: center;
+  color: #FF8C00;
+  font-size: 28px;
+  margin-bottom: 32px;
+}
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.detail-card {
+  background-color: rgba(19, 20, 22, 0.92);
+  border: 1px solid #2A2F38;
+  border-radius: 12px;
+  padding: 18px 22px;
+  transition: border-color 0.2s ease;
+}
+
+.detail-card:hover {
+  border-color: #00FFFF;
+}
+
+.detail-card h3 {
+  color: #FF8C00;
+  font-size: 16px;
+  margin: 0 0 6px;
+}
+
+.detail-card p {
+  color: #E6EDF3;
+  font-size: 14px;
+  margin: 0;
+}
+
+.detail-card a {
+  color: #00FFFF;
+  text-decoration: none;
+}
+
+.detail-card a:hover {
+  color: #FF8C00;
+  text-decoration: underline;
+}
+
+.contact-form {
+  background-color: rgba(19, 20, 22, 0.92);
+  border: 1px solid #2A2F38;
+  border-radius: 12px;
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contact-form h3 {
+  color: #00FFFF;
+  font-size: 20px;
+  margin: 0 0 8px;
+}
+
+.contact-form label {
+  color: #B0B8C4;
+  font-size: 13px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  background-color: #0D1117;
+  border: 1px solid #2A2F38;
+  border-radius: 8px;
+  padding: 12px 14px;
+  color: #E6EDF3;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #00FFFF;
+}
+
+.submit-btn {
+  margin-top: 8px;
+  background-color: #FF8C00;
+  color: #0D1117;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.submit-btn:hover {
+  background-color: #00FFFF;
+  transform: translateY(-2px);
+}
+
+html, body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+/* პლანშეტი / ჰედერის გადაწყობა */
+@media (max-width: 1050px) {
+  #header1 {
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 0 6px;
+    padding: 16px;
+    gap: 14px;
+  }
+
+  #header1 nav {
+    order: 3;
+    flex: 1 1 100%;
+  }
+
+  #header1 .nav-list {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 20px;
+  }
+
+  .contact-info,
+  .catalog-info,
+  .testimonials-info {
+    margin-left: 0;
+    text-align: center;
+    max-width: 100%;
+  }
+}
+
+/* 2 სვეტი ბადეებზე */
+@media (max-width: 900px) {
+  .catalog-grid,
+  .testimonials-grid,
+  .home-features {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .contact-layout,
+  .auth-grid,
+  .hero-box {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* მობილური */
+@media (max-width: 640px) {
+  #header1 {
+    position: static;
+    min-height: auto;
+    padding: 12px;
+  }
+
+  #header1 .nav-list {
+    list-style-type: none;
+    gap: 8px 14px;
+    font-size: 14px;
+  }
+
+  #header1 .nav-list li {
+    white-space: normal;
+  }
+
+  .catalog-grid,
+  .testimonials-grid,
+  .home-features {
+    grid-template-columns: 1fr;
+  }
+}
+

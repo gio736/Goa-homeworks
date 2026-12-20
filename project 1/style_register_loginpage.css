@@ -180,7 +180,80 @@ color: black;
 }
 
 
+html, body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
 
+/* პლანშეტი / ჰედერის გადაწყობა */
+@media (max-width: 1050px) {
+  #header1 {
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 0 6px;
+    padding: 16px;
+    gap: 14px;
+  }
+
+  #header1 nav {
+    order: 3;
+    flex: 1 1 100%;
+  }
+
+  #header1 .nav-list {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 20px;
+  }
+
+  .contact-info,
+  .catalog-info,
+  .testimonials-info {
+    margin-left: 0;
+    text-align: center;
+    max-width: 100%;
+  }
+}
+
+/* 2 სვეტი ბადეებზე */
+@media (max-width: 900px) {
+  .catalog-grid,
+  .testimonials-grid,
+  .home-features {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .contact-layout,
+  .auth-grid,
+  .hero-box {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* მობილური */
+@media (max-width: 640px) {
+  #header1 {
+    position: static;
+    min-height: auto;
+    padding: 12px;
+  }
+
+  #header1 .nav-list {
+    list-style-type: none;
+    gap: 8px 14px;
+    font-size: 14px;
+  }
+
+  #header1 .nav-list li {
+    white-space: normal;
+  }
+
+  .catalog-grid,
+  .testimonials-grid,
+  .home-features {
+    grid-template-columns: 1fr;
+  }
+}
 
 
 

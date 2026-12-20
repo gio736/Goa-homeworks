@@ -1,0 +1,200 @@
+
+
+
+body {
+  display: flex;
+  flex-direction: column;
+  background-image: url('Gemini_Generated_Image_k5duzdk5duzdk5du.jpeg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  height: 300vh;
+  margin: 0;
+}
+
+#header1 {
+  background-color: #131416;
+  min-height: 170px;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 16px 40px;
+  margin: 0 10px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+#header1 nav {
+  position: static;
+  transform: none;
+  margin: 0 auto;
+  flex: 1 1 auto;
+  display: flex;
+  justify-content: center;
+}
+
+#header1 .nav-list {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  list-style-type: disc;
+  color: #ffffff;
+  margin: 0;
+  padding: 0;
+}
+
+#header1 .nav-list li {
+  white-space: nowrap;
+}
+
+#header1 .nav-list a,
+#header1 .nav-list .link {
+  color: aqua;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+#header1 .nav-list a:hover,
+#header1 .nav-list .link:hover {
+  color: #FF8C00;
+}
+
+.contact-info {
+  margin-left: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: right;
+  color: #B0B8C4;
+  font-size: 13px;
+  max-width: 320px;
+}
+
+.contact-info h3,
+.contact-info .page-title {
+  color: #FF8C00;
+  font-weight: bold;
+  font-size: 16px;
+  margin: 0 0 2px;
+}
+
+.contact-info p {
+  margin: 0;
+}
+
+.contact-info a {
+  color: #00FFFF;
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  color: #FF8C00;
+}
+
+.testimonials-section {
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 0 24px;
+}
+
+.section-title {
+  text-align: center;
+  color: #FF8C00;
+  font-size: 28px;
+  margin-bottom: 32px;
+  letter-spacing: 0.5px;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.testimonial-card {
+  background-color: rgba(19, 20, 22, 0.92);
+  border: 1px solid #2A2F38;
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-4px);
+  border-color: #00FFFF;
+}
+
+.stars {
+  color: #FF8C00;
+  font-size: 18px;
+  letter-spacing: 2px;
+}
+
+.review-text {
+  color: #E6EDF3;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.reviewer {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  border-top: 1px solid #2A2F38;
+  padding-top: 12px;
+}
+
+.reviewer .name {
+  color: #00FFFF;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.reviewer .role {
+  color: #B0B8C4;
+  font-size: 12px;
+}
+
+/* პატარა ეკრანებზე (პლანშეტი / ტელეფონი) */
+@media (max-width: 900px) {
+  .testimonials-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
